@@ -1,4 +1,4 @@
-<b> wordCrowd milestone</b>
+<b> WordCrowd milestone</b>
 
 <h4>WORD CROWD DEVELOPMENT</h4>
 <h4>1. Initial Version</h4>
