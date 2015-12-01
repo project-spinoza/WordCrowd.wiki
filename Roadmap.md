@@ -4,7 +4,7 @@
 {|
 |No. || Title || Usage || Status
 |-
-|1 || Initial Version || [[view| http://openspinoza.org/wordcrowd/setup]] || '''Done #00ff00'''
+|1 || Initial Version || [[view| http://openspinoza.org/wordcrowd/setup]] || Done
 |}
 
 <br>
