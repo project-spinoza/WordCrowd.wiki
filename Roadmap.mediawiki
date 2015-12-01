@@ -12,7 +12,7 @@
 {|
 |No. || Title || Desc|| Status
 |-
-|2.1 || Test Cases || Write test cases || Done
+|2.1 || Test Cases || Write test cases || <span style="color:green">Done</span>
 |-
 |2.2 || Release || Release WordCrowd-v1.0 || Done
 |}
