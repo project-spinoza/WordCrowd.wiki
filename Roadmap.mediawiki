@@ -12,9 +12,9 @@
 {|
 |No. || Title || Desc|| Status
 |-
-|2.1 || Test Cases || Write test cases || P
+|2.1 || Test Cases || Write test cases || Done
 |-
-|2.2 || Release || Release WordCrowd-v1.0 || P
+|2.2 || Release || Release WordCrowd-v1.0 || Done
 |}
 
 <br>
@@ -22,11 +22,11 @@
 {|
 |No. || Title || Desc|| Status
 |-
-|3.1 || Stop Words || Remove stop words from text || P
+|3.1 || Stop Words || Remove stop words from text || Done
 |-
-|3.2 || Refinement || Refine & clean code || P
+|3.2 || Refinement || Refine & clean code || Done
 |-
-|3.3 || Test Cases || Write Test Cases || P
+|3.3 || Test Cases || Write Test Cases || Done
 |}
 
 <br>
@@ -34,7 +34,7 @@
 {|
 |No. || Title || Desc|| Status
 |-
-|4.1 || Weighted Data || Add option to set weighted words e.g. settings.weightedWords([..]) || P
+|4.1 || Weighted Data || Add option to set weighted words e.g. settings.weightedWords([..]) || In Progress
 |-
 |4.2 || Json Data || Add option to read Json data from file || P
 |-
