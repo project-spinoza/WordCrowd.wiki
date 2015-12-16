@@ -14,7 +14,7 @@
 |-
 |2.1 || Test Cases || Write test cases || <font color="green">Done</font>
 |-
-|2.2 || Release || Release WordCrowd-v1.0 || Done
+|2.2 || Release || Release WordCrowd-v1.0 || P
 |}
 
 <br>
@@ -34,7 +34,7 @@
 {|
 |No. || Title || Desc|| Status
 |-
-|4.1 || Weighted Data || Add option to set weighted words e.g. settings.weightedWords([..]) || In Progress
+|4.1 || Weighted Data || Add option to set weighted words e.g. settings.weightedWords([..]) || Done
 |-
 |4.2 || Json Data || Add option to read Json data from file || Done
 |-
